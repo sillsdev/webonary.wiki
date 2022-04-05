@@ -1,0 +1,1 @@
+Use qTranslate-XT instead of qTranslate-X. The settings are the same, but this new version actually works.
